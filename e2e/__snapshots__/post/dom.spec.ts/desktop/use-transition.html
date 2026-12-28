@@ -2,8 +2,8 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "useTransition 이해하기",
-    "description": "상태 업데이트의 우선 순위를 지정해보자",
+    "headline": "React useTransition 이해하기",
+    "description": "startTransition으로 상태 업데이트 우선순위 정하기",
     "image": "https://1ilsang.dev/posts/use-transition/cover.webp",
     "datePublished": "2023-06-04T11:38:16.720Z",
     "dateModified": "2023-06-04T11:38:16.720Z",
@@ -403,7 +403,7 @@
   tabindex="-1"
   class="h-auto min-h-full max-w-(--breakpoint-md) py-20 md:py-28 xl:pt-20 xl:pb-24 mx-4 min-[790px]:m-auto print:py-0 xl:!pb-6"
 >
-  <h1 class="text-4xl break-words md:text-6xl">useTransition 이해하기</h1>
+  <h1 class="text-4xl break-words md:text-6xl">React useTransition 이해하기</h1>
   <section class="flex items-center mt-4">
     <a
       aria-label="About 페이지로 이동"
@@ -1191,7 +1191,7 @@
   </section>
   <a
     class="inline-block text-highlight leading-[1.1] after:transition-[width] after:duration-500 ease-in-out hover:after:w-[100%] after:w-0 after:block after:h-[1px] print:text-black print:underline after:bg-highlight after:content-[&quot;&quot;] mt-24 [&amp;&amp;]:text-transparent bg-rainbow-water bg-clip-text bg-[length:400%_400%] animate-rainbow-water"
-    href="https://github.com/1ilsang/dev/issues/new?labels=🧊 comment&amp;assignees=1ilsang&amp;title=[🧊] useTransition%20%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0&amp;body=&lt;!-- 환영합니다. 이슈 남겨주시면 빠르게 답변드리겠습니다. 🙇 --&gt;"
+    href="https://github.com/1ilsang/dev/issues/new?labels=🧊 comment&amp;assignees=1ilsang&amp;title=[🧊] React%20useTransition%20%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0&amp;body=&lt;!-- 환영합니다. 이슈 남겨주시면 빠르게 답변드리겠습니다. 🙇 --&gt;"
     rel="noopener noreferrer"
     target="_blank"
     >📮 이 포스트에 관심 있으신가요? 이슈를 남겨주세요! 👍</a
@@ -1253,13 +1253,13 @@
             <h3
               class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
             >
-              페이지 이탈시 확인 컨펌창 만들기
+              React 페이지 이탈 방지 컨펌창 만들기
             </h3>
             <p
               id="related-post-use-prevent-leave-description"
               class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
             >
-              usePreventLeave를 알아보자
+              beforeunload와 popstate로 새로고침, 뒤로 가기 막기
             </p>
             <time
               class="text-sub-blue group-hover:text-on-vibrant"

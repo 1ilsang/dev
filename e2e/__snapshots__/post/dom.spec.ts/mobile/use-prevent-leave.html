@@ -2,8 +2,8 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "페이지 이탈시 확인 컨펌창 만들기",
-    "description": "usePreventLeave를 알아보자",
+    "headline": "React 페이지 이탈 방지 컨펌창 만들기",
+    "description": "beforeunload와 popstate로 새로고침, 뒤로 가기 막기",
     "image": "https://1ilsang.dev/posts/use-prevent-leave/cover.webp",
     "datePublished": "2023-03-12T06:14:32.600Z",
     "dateModified": "2023-03-12T06:14:32.600Z",
@@ -404,7 +404,7 @@
   class="h-auto min-h-full max-w-(--breakpoint-md) py-20 md:py-28 xl:pt-20 xl:pb-24 mx-4 min-[790px]:m-auto print:py-0 xl:!pb-6"
 >
   <h1 class="text-4xl break-words md:text-6xl">
-    페이지 이탈시 확인 컨펌창 만들기
+    React 페이지 이탈 방지 컨펌창 만들기
   </h1>
   <section class="flex items-center mt-4">
     <a
@@ -1059,7 +1059,7 @@
   </section>
   <a
     class="inline-block text-highlight leading-[1.1] after:transition-[width] after:duration-500 ease-in-out hover:after:w-[100%] after:w-0 after:block after:h-[1px] print:text-black print:underline after:bg-highlight after:content-[&quot;&quot;] mt-24 [&amp;&amp;]:text-transparent bg-rainbow-water bg-clip-text bg-[length:400%_400%] animate-rainbow-water"
-    href="https://github.com/1ilsang/dev/issues/new?labels=🧊 comment&amp;assignees=1ilsang&amp;title=[🧊] %ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%9D%B4%ED%83%88%EC%8B%9C%20%ED%99%95%EC%9D%B8%20%EC%BB%A8%ED%8E%8C%EC%B0%BD%20%EB%A7%8C%EB%93%A4%EA%B8%B0&amp;body=&lt;!-- 환영합니다. 이슈 남겨주시면 빠르게 답변드리겠습니다. 🙇 --&gt;"
+    href="https://github.com/1ilsang/dev/issues/new?labels=🧊 comment&amp;assignees=1ilsang&amp;title=[🧊] React%20%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%9D%B4%ED%83%88%20%EB%B0%A9%EC%A7%80%20%EC%BB%A8%ED%8E%8C%EC%B0%BD%20%EB%A7%8C%EB%93%A4%EA%B8%B0&amp;body=&lt;!-- 환영합니다. 이슈 남겨주시면 빠르게 답변드리겠습니다. 🙇 --&gt;"
     rel="noopener noreferrer"
     target="_blank"
     >📮 이 포스트에 관심 있으신가요? 이슈를 남겨주세요! 👍</a
@@ -1080,10 +1080,12 @@
     <div class="flex justify-between gap-4">
       <a
         class="group flex flex-col gap-1 max-w-[45%] hover:text-highlight duration-300 items-start text-left"
-        aria-label="이전 글: Renovate 간단하게 살펴보기"
+        aria-label="이전 글: Renovate로 패키지 업데이트 자동화하기"
         href="/post/renovate"
         ><span class="text-sm text-date-gray">← 이전 글</span
-        ><span class="title-underline">Renovate 간단하게 살펴보기</span></a
+        ><span class="title-underline"
+          >Renovate로 패키지 업데이트 자동화하기</span
+        ></a
       ><a
         class="group flex flex-col gap-1 max-w-[45%] hover:text-highlight duration-300 items-end text-right ml-auto"
         aria-label="다음 글: TypeScript 5.0 살펴보기"
@@ -1158,13 +1160,13 @@
             <h3
               class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
             >
-              useTransition 이해하기
+              React useTransition 이해하기
             </h3>
             <p
               id="related-post-use-transition-description"
               class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
             >
-              상태 업데이트의 우선 순위를 지정해보자
+              startTransition으로 상태 업데이트 우선순위 정하기
             </p>
             <time
               class="text-sub-blue group-hover:text-on-vibrant"

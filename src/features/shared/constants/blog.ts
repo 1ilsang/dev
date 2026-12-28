@@ -16,9 +16,10 @@ export enum ImageUrl {
 export enum MetaTitle {
   HOME = '1ilsang.dev',
 }
-export enum MetaDescription {
-  HOME = 'Software Engineer',
-}
+// 한글 값을 enum에 두면 Turbopack(Next.js 16.2.6) 빌드가 실패해 객체로 둔다.
+export const MetaDescription = {
+  HOME: '프런트엔드 개발자 1ilsang의 기술 블로그',
+} as const;
 export enum MetaKeywords {
   HOME = '1ilsang, dev, front, frontend, react, software, developer, engineer, node.js, nodejs',
 }

@@ -7,8 +7,9 @@ import { Navbar } from '~/shared/components/nav/Navbar';
 import { Portal } from '~/shared/portal/Container';
 
 export const metadata: Metadata = {
-  title: '1ilsang | About',
-  description: 'Software Engineer',
+  title: '1ilsang | Software Engineer',
+  description:
+    '우아한형제들 Software Engineer, MDN 한국팀 Organizer, Node.js Triager',
   alternates: { canonical: '/about' },
 };
 

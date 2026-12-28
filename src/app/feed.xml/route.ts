@@ -1,4 +1,5 @@
 import { MyProfile } from '~/about/headline/data/profile';
+import { MetaDescription } from '~/shared/constants/blog';
 import { getAllPost } from '~/shared/helpers/mdx/getPost';
 
 export const dynamic = 'force-static';
@@ -24,7 +25,7 @@ export async function GET() {
   <channel>
     <title>1ilsang.dev</title>
     <link>${href}</link>
-    <description>Software Engineer</description>
+    <description>${MetaDescription.HOME}</description>
     <language>ko</language>
     <atom:link href="${href}/feed.xml" rel="self" type="application/rss+xml"/>
 ${items}
