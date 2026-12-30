@@ -4,19 +4,25 @@ on:
   issues:
     types: [labeled]
 
+permissions: {}
+
 jobs:
   send_notification:
     runs-on: ubuntu-latest
 
     steps:
       - name: Trim issue body to 3 lines
+        # 이슈 본문은 누구나 쓸 수 있으므로 셸 코드에 직접 넣지 않고 env로 넘긴다.
+        # 구분자는 본문으로 환경 변수를 끼워 넣지 못하게 매번 새로 만든다.
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
         run: |
-          echo "${{ github.event.issue.body }}" | head -n 3 > trimmed_body.txt
-          echo "TRIMMED_BODY<<EOF" >> $GITHUB_ENV
-          while IFS= read -r line; do
-            echo "$line" >> $GITHUB_ENV
-          done < trimmed_body.txt
-          echo "EOF" >> $GITHUB_ENV
+          DELIMITER="$(openssl rand -hex 16)"
+          {
+            echo "TRIMMED_BODY<<$DELIMITER"
+            head -n 3 <<< "$ISSUE_BODY"
+            echo "$DELIMITER"
+          } >> "$GITHUB_ENV"
 
       - name: Send Email Notification
         uses: dawidd6/action-send-mail@v5
