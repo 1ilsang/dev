@@ -16,7 +16,10 @@ on:
 jobs:
   i:
     timeout-minutes: 60
-    runs-on: macos-latest
+    # 맥 실행기는 부족해서 시작하지 못하고 취소되는 일이 잦다.
+    # Playwright 1.60은 ubuntu-latest(26.04)를 지원하지 않아 24.04로 고정한다.
+    # 버전을 바꾸면 화면 스냅샷도 update-screen-snapshots로 다시 만든다.
+    runs-on: ubuntu-24.04
     env:
       TZ: Asia/Seoul
 
@@ -27,6 +30,8 @@ jobs:
         uses: ./.github/actions/pnpm-install
 
       - name: 🥦 Install playwright
+        # 설치가 멈추면 60분을 기다리지 않고 끊는다.
+        timeout-minutes: 10
         uses: ./.github/actions/playwright-install
 
       - name: 🏗 Build and Export
