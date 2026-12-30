@@ -4,8 +4,6 @@ name: update-screen-snapshots
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ci/e2e-ubuntu]
 
 permissions:
   contents: read
