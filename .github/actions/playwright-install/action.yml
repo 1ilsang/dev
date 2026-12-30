@@ -16,7 +16,7 @@ runs:
       uses: actions/cache@v6
       with:
         # https://playwright.dev/docs/browsers#managing-browser-binaries
-        path: ~/Library/Caches/ms-playwright
+        path: ${{ runner.os == 'macOS' && '~/Library/Caches/ms-playwright' || '~/.cache/ms-playwright' }}
         key: ${{ runner.os }}-playwright-${{ steps.playwright-version.outputs.PLAYWRIGHT_VERSION }}
       id: cache-playwright-browsers
 
@@ -24,3 +24,9 @@ runs:
       shell: bash
       if: steps.cache-playwright-browsers.outputs.cache-hit != 'true'
       run: pnpm e2e:install
+
+    # 리눅스의 시스템 라이브러리는 브라우저 캐시에 들어 있지 않다.
+    - name: Install system dependencies
+      shell: bash
+      if: steps.cache-playwright-browsers.outputs.cache-hit == 'true' && runner.os == 'Linux'
+      run: pnpm exec playwright install-deps webkit
