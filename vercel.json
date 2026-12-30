@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/post",
+      "destination": "/posts",
+      "permanent": true
+    },
+    {
       "source": "/posts/2023",
       "destination": "/post/2023",
       "permanent": true
@@ -317,6 +322,11 @@
       "permanent": true
     },
     {
+      "source": "/posts/nodejs-architecture",
+      "destination": "/post/nodejs-architecture-dive",
+      "permanent": true
+    },
+    {
       "source": "/posts/nodejs-architecture-dive",
       "destination": "/post/nodejs-architecture-dive",
       "permanent": true
@@ -342,6 +352,21 @@
       "permanent": true
     },
     {
+      "source": "/posts/remote-work-in-bali",
+      "destination": "/post/bali-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/remote-work-in-jeju",
+      "destination": "/post/jeju-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/remote-work-jeju",
+      "destination": "/post/jeju-remote-work",
+      "permanent": true
+    },
+    {
       "source": "/posts/renovate",
       "destination": "/post/renovate",
       "permanent": true
@@ -357,8 +382,18 @@
       "permanent": true
     },
     {
+      "source": "/posts/storybook-review",
+      "destination": "/post/storybook7",
+      "permanent": true
+    },
+    {
       "source": "/posts/storybook7",
       "destination": "/post/storybook7",
+      "permanent": true
+    },
+    {
+      "source": "/posts/supply-chain-attack",
+      "destination": "/post/is-supply-chain-attack",
       "permanent": true
     },
     {
@@ -368,6 +403,11 @@
     },
     {
       "source": "/posts/turborepo",
+      "destination": "/post/turborepo",
+      "permanent": true
+    },
+    {
+      "source": "/posts/turborepo-experience",
       "destination": "/post/turborepo",
       "permanent": true
     },
@@ -409,6 +449,161 @@
     {
       "source": "/posts/woowa-type-review",
       "destination": "/post/woowa-type-review",
+      "permanent": true
+    },
+    {
+      "source": "/storybook7",
+      "destination": "/post/storybook7",
+      "permanent": true
+    },
+    {
+      "source": "/tags/2023",
+      "destination": "/post/2023",
+      "permanent": true
+    },
+    {
+      "source": "/tags/ECMAScript",
+      "destination": "/post/array-prototype-sort",
+      "permanent": true
+    },
+    {
+      "source": "/tags/activity",
+      "destination": "/posts/activity",
+      "permanent": true
+    },
+    {
+      "source": "/tags/ads",
+      "destination": "/post/google-adsense",
+      "permanent": true
+    },
+    {
+      "source": "/tags/array",
+      "destination": "/post/array-prototype-sort",
+      "permanent": true
+    },
+    {
+      "source": "/tags/ast",
+      "destination": "/post/deploy-eslint-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/tags/binary",
+      "destination": "/tags/algorithm",
+      "permanent": true
+    },
+    {
+      "source": "/tags/book",
+      "destination": "/tags/book-review",
+      "permanent": true
+    },
+    {
+      "source": "/tags/brute-force",
+      "destination": "/tags/algorithm",
+      "permanent": true
+    },
+    {
+      "source": "/tags/const",
+      "destination": "/post/typescript5",
+      "permanent": true
+    },
+    {
+      "source": "/tags/context",
+      "destination": "/post/micro-state-management-review",
+      "permanent": true
+    },
+    {
+      "source": "/tags/contribution",
+      "destination": "/tags/open-source",
+      "permanent": true
+    },
+    {
+      "source": "/tags/decorator",
+      "destination": "/post/typescript5",
+      "permanent": true
+    },
+    {
+      "source": "/tags/eniac",
+      "destination": "/post/proving-ground-review",
+      "permanent": true
+    },
+    {
+      "source": "/tags/graph",
+      "destination": "/tags/algorithm",
+      "permanent": true
+    },
+    {
+      "source": "/tags/hooks",
+      "destination": "/post/use-transition",
+      "permanent": true
+    },
+    {
+      "source": "/tags/is",
+      "destination": "/post/is-supply-chain-attack",
+      "permanent": true
+    },
+    {
+      "source": "/tags/lint",
+      "destination": "/post/prettier3",
+      "permanent": true
+    },
+    {
+      "source": "/tags/mozilla",
+      "destination": "/tags/mdn",
+      "permanent": true
+    },
+    {
+      "source": "/tags/object-keys",
+      "destination": "/post/typescript-subtyping",
+      "permanent": true
+    },
+    {
+      "source": "/tags/popstate",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/tags/popup",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/tags/senimar",
+      "destination": "/post/2024-woowa-ignite",
+      "permanent": true
+    },
+    {
+      "source": "/tags/simulation",
+      "destination": "/tags/algorithm",
+      "permanent": true
+    },
+    {
+      "source": "/tags/sort",
+      "destination": "/post/array-prototype-sort",
+      "permanent": true
+    },
+    {
+      "source": "/tags/test",
+      "destination": "/tags/testing",
+      "permanent": true
+    },
+    {
+      "source": "/tags/undici",
+      "destination": "/post/nodejs-architecture-dive",
+      "permanent": true
+    },
+    {
+      "source": "/tags/usePreventLeave",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/tags/v8",
+      "destination": "/post/nodejs-architecture-dive",
+      "permanent": true
+    },
+    {
+      "source": "/tags/valtio",
+      "destination": "/post/micro-state-management-review",
       "permanent": true
     }
   ]
