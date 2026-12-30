@@ -12,6 +12,7 @@ import { ImageModal } from '~/shared/components/modal/ImageModal';
 import { Navbar } from '~/shared/components/nav/Navbar';
 import { NavProgress } from '~/shared/components/nav/Progress';
 import { getAllPost, getPostBySlug } from '~/shared/helpers/mdx/getPost';
+import { RSS_ALTERNATE } from '~/shared/helpers/metadata';
 import { Portal } from '~/shared/portal/Container';
 
 type PostSlug = Pick<PostType, 'slug'>;
@@ -102,6 +103,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/post/${slug}`,
+      types: RSS_ALTERNATE,
     },
     openGraph: {
       title,

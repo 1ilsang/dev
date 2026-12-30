@@ -13,6 +13,7 @@ import {
 } from '~/shared/constants/blog';
 import { THEME_COLOR, THEME_INIT_SCRIPT } from '~/shared/constants/theme';
 
+import { RSS_ALTERNATE } from '~/shared/helpers/metadata';
 import { ScrollToTop } from '~/shared/hooks/useScrollToTop';
 
 import '~/styles/global.css';
@@ -94,9 +95,7 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.json',
   alternates: {
-    types: {
-      'application/rss+xml': '/feed.xml',
-    },
+    types: RSS_ALTERNATE,
   },
   appleWebApp: {
     title: '1ilsang.dev',

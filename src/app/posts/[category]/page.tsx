@@ -8,6 +8,7 @@ import { Footer } from '~/shared/components/Footer';
 import { MainLayout } from '~/shared/components/MainLayout';
 import { Navbar } from '~/shared/components/nav/Navbar';
 import { getAllPost } from '~/shared/helpers/mdx/getPost';
+import { createPageMetadata } from '~/shared/helpers/metadata';
 
 type Props = {
   params: Promise<{ category: string }>;
@@ -50,11 +51,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = findCategory(categorySlug);
   if (!category) notFound();
 
-  return {
+  return createPageMetadata({
     title: `1ilsang | ${category} Posts`,
     description: `${category} 카테고리의 기술 블로그 글 목록`,
-    alternates: { canonical: getCategoryPath(category) },
-  };
+    path: getCategoryPath(category),
+  });
 }
 
 export const dynamicParams = false;

@@ -6,12 +6,13 @@ import { Footer } from '~/shared/components/Footer';
 import { MainLayout } from '~/shared/components/MainLayout';
 import { Navbar } from '~/shared/components/nav/Navbar';
 import { getAllPost } from '~/shared/helpers/mdx/getPost';
+import { createPageMetadata } from '~/shared/helpers/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: '1ilsang | Posts',
   description: '기술 블로그 글 목록',
-  alternates: { canonical: '/posts' },
-};
+  path: '/posts',
+});
 
 export type ServerPost = Omit<PostType, 'MDX'>;
 

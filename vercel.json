@@ -1,0 +1,415 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/posts/2023",
+      "destination": "/post/2023",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024-woowa-ignite",
+      "destination": "/post/2024-woowa-ignite",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/bali-remote",
+      "destination": "/post/bali-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/geultto8-seminar",
+      "destination": "/post/geultto8-open-source-seminar",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/inflearn/pangyo-03-dev-career",
+      "destination": "/post/inflearn-meetup-03-dev-career",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/junction2023",
+      "destination": "/post/junction2023",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/mdn/mdn-contributing-translations",
+      "destination": "/post/mdn-contributing-translations",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/mdn/woowa-ignite",
+      "destination": "/post/2024-woowa-ignite",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/mdn/yari-content-ko",
+      "destination": "/post/mdn-ko-organizer",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/remote-work/bali-remote",
+      "destination": "/post/bali-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/activity/remote-work/jeju-remote",
+      "destination": "/post/jeju-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/goorm/195687",
+      "destination": "/post/goorm-195687",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/goorm/195692",
+      "destination": "/post/goorm-195692",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/goorm/195693",
+      "destination": "/post/goorm-195693",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/goorm/195696",
+      "destination": "/post/goorm-195696",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/goorm/195698",
+      "destination": "/post/goorm-195698",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/leetcode/easy/2727",
+      "destination": "/post/leetcode-easy-2727",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/leetcode/hard/42",
+      "destination": "/post/leetcode-hard-42",
+      "permanent": true
+    },
+    {
+      "source": "/posts/algorithm/leetcode/medium/238",
+      "destination": "/post/leetcode-medium-238",
+      "permanent": true
+    },
+    {
+      "source": "/posts/array-prototype-sort",
+      "destination": "/post/array-prototype-sort",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bali-remote-work",
+      "destination": "/post/bali-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/book/micro-state-management",
+      "destination": "/post/micro-state-management-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/book/proving-ground",
+      "destination": "/post/proving-ground-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/book/quality-of-job",
+      "destination": "/post/quality-of-job-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/book/woowa-type",
+      "destination": "/post/woowa-type-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/deploy-eslint-plugin",
+      "destination": "/post/deploy-eslint-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/posts/geultto8-open-source-seminar",
+      "destination": "/post/geultto8-open-source-seminar",
+      "permanent": true
+    },
+    {
+      "source": "/posts/google-adsense",
+      "destination": "/post/google-adsense",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goorm-195687",
+      "destination": "/post/goorm-195687",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goorm-195692",
+      "destination": "/post/goorm-195692",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goorm-195693",
+      "destination": "/post/goorm-195693",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goorm-195696",
+      "destination": "/post/goorm-195696",
+      "permanent": true
+    },
+    {
+      "source": "/posts/goorm-195698",
+      "destination": "/post/goorm-195698",
+      "permanent": true
+    },
+    {
+      "source": "/posts/implicit-coercion",
+      "destination": "/post/implicit-coercion",
+      "permanent": true
+    },
+    {
+      "source": "/posts/inflearn-meetup-03-dev-career",
+      "destination": "/post/inflearn-meetup-03-dev-career",
+      "permanent": true
+    },
+    {
+      "source": "/posts/is-supply-chain-attack",
+      "destination": "/post/is-supply-chain-attack",
+      "permanent": true
+    },
+    {
+      "source": "/posts/jeju-remote-work",
+      "destination": "/post/jeju-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/dev-server",
+      "destination": "/post/vite-dev-server",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/eslint-plugin",
+      "destination": "/post/deploy-eslint-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/google-adsense",
+      "destination": "/post/google-adsense",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/implicit-coercion",
+      "destination": "/post/implicit-coercion",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/mdn-ko-reviewer",
+      "destination": "/post/mdn-ko-organizer",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/prettier3",
+      "destination": "/post/prettier3",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/renovate",
+      "destination": "/post/renovate",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/sort",
+      "destination": "/post/array-prototype-sort",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/storybook7",
+      "destination": "/post/storybook7",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/turborepo",
+      "destination": "/post/turborepo",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/typescript-subtyping",
+      "destination": "/post/typescript-subtyping",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/typescript5",
+      "destination": "/post/typescript5",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/use-prevent-leave",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/use-prevet-leave",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/use-transition",
+      "destination": "/post/use-transition",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/visual-regression-test",
+      "destination": "/post/visual-regression-test",
+      "permanent": true
+    },
+    {
+      "source": "/posts/js/vite-dev-server",
+      "destination": "/post/vite-dev-server",
+      "permanent": true
+    },
+    {
+      "source": "/posts/junction2023",
+      "destination": "/post/junction2023",
+      "permanent": true
+    },
+    {
+      "source": "/posts/leetcode-easy-2727",
+      "destination": "/post/leetcode-easy-2727",
+      "permanent": true
+    },
+    {
+      "source": "/posts/leetcode-hard-42",
+      "destination": "/post/leetcode-hard-42",
+      "permanent": true
+    },
+    {
+      "source": "/posts/leetcode-medium-238",
+      "destination": "/post/leetcode-medium-238",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mac-init-apps",
+      "destination": "/post/mac-init-apps",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mdn-contributing-translations",
+      "destination": "/post/mdn-contributing-translations",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mdn-ko-organizer",
+      "destination": "/post/mdn-ko-organizer",
+      "permanent": true
+    },
+    {
+      "source": "/posts/micro-state-management-review",
+      "destination": "/post/micro-state-management-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/n-api",
+      "destination": "/post/n-api",
+      "permanent": true
+    },
+    {
+      "source": "/posts/nodejs-architecture-dive",
+      "destination": "/post/nodejs-architecture-dive",
+      "permanent": true
+    },
+    {
+      "source": "/posts/object-type",
+      "destination": "/post/object-type",
+      "permanent": true
+    },
+    {
+      "source": "/posts/prettier3",
+      "destination": "/post/prettier3",
+      "permanent": true
+    },
+    {
+      "source": "/posts/proving-ground-review",
+      "destination": "/post/proving-ground-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/quality-of-job-review",
+      "destination": "/post/quality-of-job-review",
+      "permanent": true
+    },
+    {
+      "source": "/posts/renovate",
+      "destination": "/post/renovate",
+      "permanent": true
+    },
+    {
+      "source": "/posts/retrospect/2023",
+      "destination": "/post/2023",
+      "permanent": true
+    },
+    {
+      "source": "/posts/rust/udemy-rust-programming",
+      "destination": "/post/udemy-rust-programming",
+      "permanent": true
+    },
+    {
+      "source": "/posts/storybook7",
+      "destination": "/post/storybook7",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tool/mac/init",
+      "destination": "/post/mac-init-apps",
+      "permanent": true
+    },
+    {
+      "source": "/posts/turborepo",
+      "destination": "/post/turborepo",
+      "permanent": true
+    },
+    {
+      "source": "/posts/typescript-subtyping",
+      "destination": "/post/typescript-subtyping",
+      "permanent": true
+    },
+    {
+      "source": "/posts/typescript5",
+      "destination": "/post/typescript5",
+      "permanent": true
+    },
+    {
+      "source": "/posts/udemy-rust-programming",
+      "destination": "/post/udemy-rust-programming",
+      "permanent": true
+    },
+    {
+      "source": "/posts/use-prevent-leave",
+      "destination": "/post/use-prevent-leave",
+      "permanent": true
+    },
+    {
+      "source": "/posts/use-transition",
+      "destination": "/post/use-transition",
+      "permanent": true
+    },
+    {
+      "source": "/posts/visual-regression-test",
+      "destination": "/post/visual-regression-test",
+      "permanent": true
+    },
+    {
+      "source": "/posts/vite-dev-server",
+      "destination": "/post/vite-dev-server",
+      "permanent": true
+    },
+    {
+      "source": "/posts/woowa-type-review",
+      "destination": "/post/woowa-type-review",
+      "permanent": true
+    }
+  ]
+}
