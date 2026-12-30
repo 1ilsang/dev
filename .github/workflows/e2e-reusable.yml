@@ -30,6 +30,8 @@ jobs:
         uses: ./.github/actions/pnpm-install
 
       - name: 🥦 Install playwright
+        # 설치가 멈추면 60분을 기다리지 않고 끊는다.
+        timeout-minutes: 10
         uses: ./.github/actions/playwright-install
 
       - name: 🏗 Build and Export
