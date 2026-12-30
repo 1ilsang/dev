@@ -97,6 +97,7 @@
     "out/**",
     "pnpm-lock.yaml",
     "coverage/**",
-    "_posts/**/cspell.json"
+    "_posts/**/cspell.json",
+    "src/features/shared/helpers/mdx/imageSizes.ts"
   ]
 }
