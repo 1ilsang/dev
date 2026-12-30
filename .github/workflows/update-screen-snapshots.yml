@@ -1,0 +1,43 @@
+# 화면 스냅샷을 e2e와 같은 환경에서 다시 만든다.
+# 끝나면 artifact를 받아 e2e/__snapshots__에 덮어쓰고 커밋한다.
+name: update-screen-snapshots
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ci/e2e-ubuntu]
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    timeout-minutes: 30
+    runs-on: ubuntu-24.04
+    env:
+      TZ: Asia/Seoul
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 🌱 Install pnpm
+        uses: ./.github/actions/pnpm-install
+
+      - name: 🥦 Install playwright
+        timeout-minutes: 10
+        uses: ./.github/actions/playwright-install
+
+      - name: 🏗 Build and Export
+        uses: ./.github/actions/nextjs-build-export
+        with:
+          e2e: 'true'
+
+      - name: 🩸 Update screen snapshots
+        run: pnpm exec playwright test --grep '@screen-snapshot' --update-snapshots=all
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: screen-snapshots
+          path: e2e/__snapshots__/**/*.png
+          if-no-files-found: error
+          retention-days: 10

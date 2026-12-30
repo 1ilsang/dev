@@ -16,10 +16,10 @@ on:
 jobs:
   i:
     timeout-minutes: 60
-    # 화면 스냅샷은 맥에서 만든 이미지와 비교하므로 맥에서 돌린다.
-    # 나머지는 맥 실행기가 부족해 자주 취소되어 우분투에서 돌린다.
+    # 맥 실행기는 부족해서 시작하지 못하고 취소되는 일이 잦다.
     # Playwright 1.60은 ubuntu-latest(26.04)를 지원하지 않아 24.04로 고정한다.
-    runs-on: ${{ inputs.screen-snapshot && 'macos-latest' || 'ubuntu-24.04' }}
+    # 버전을 바꾸면 화면 스냅샷도 update-screen-snapshots로 다시 만든다.
+    runs-on: ubuntu-24.04
     env:
       TZ: Asia/Seoul
 
