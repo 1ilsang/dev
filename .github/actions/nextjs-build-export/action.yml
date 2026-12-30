@@ -14,10 +14,11 @@ runs:
     - name: Restore Next.js related caches
       uses: actions/cache@v6
       with:
+        # 컨테이너에서는 github.workspace가 실제 경로와 달라 상대 경로로 적는다.
         path: |
-          ${{ github.workspace }}/.next
-          ${{ github.workspace }}/out
-          ${{ github.workspace }}/public
+          .next
+          out
+          public
         key: ${{ runner.os }}-nextjs-store-${{ hashFiles('**/pnpm-lock.yaml') }}-${{ hashFiles('**.[jt]s', '**.[jt]sx', '**.mdx', '**.md', '**.html', '**.png') }}-${{ inputs.e2e == 'true' && 'e2e' || 'default' }}
         restore-keys: |
           ${{ runner.os }}-nextjs-store-${{ hashFiles('**/pnpm-lock.yaml') }}-

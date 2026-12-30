@@ -11,7 +11,11 @@ permissions:
 jobs:
   update:
     timeout-minutes: 30
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
+    # e2e-reusable.yml과 같은 이미지를 쓴다.
+    container:
+      image: mcr.microsoft.com/playwright:v1.60.0-noble
+      options: --user 1001
     env:
       TZ: Asia/Seoul
 
@@ -20,10 +24,6 @@ jobs:
 
       - name: 🌱 Install pnpm
         uses: ./.github/actions/pnpm-install
-
-      - name: 🥦 Install playwright
-        timeout-minutes: 10
-        uses: ./.github/actions/playwright-install
 
       - name: 🏗 Build and Export
         uses: ./.github/actions/nextjs-build-export

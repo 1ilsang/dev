@@ -16,10 +16,14 @@ on:
 jobs:
   i:
     timeout-minutes: 60
-    # 맥 실행기는 부족해서 시작하지 못하고 취소되는 일이 잦다.
-    # Playwright 1.60은 ubuntu-latest(26.04)를 지원하지 않아 24.04로 고정한다.
+    # 맥 실행기는 부족해서 시작하지 못하고 취소되는 일이 잦아 우분투에서 돌린다.
+    # 브라우저와 시스템 패키지가 들어 있는 공식 이미지를 써서 매번 내려받지 않는다.
+    # 태그는 pnpm-lock.yaml의 @playwright/test 버전과 같아야 한다.
     # 버전을 바꾸면 화면 스냅샷도 update-screen-snapshots로 다시 만든다.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.60.0-noble
+      options: --user 1001
     env:
       TZ: Asia/Seoul
 
@@ -28,11 +32,6 @@ jobs:
 
       - name: 🌱 Install pnpm
         uses: ./.github/actions/pnpm-install
-
-      - name: 🥦 Install playwright
-        # 설치가 멈추면 60분을 기다리지 않고 끊는다.
-        timeout-minutes: 10
-        uses: ./.github/actions/playwright-install
 
       - name: 🏗 Build and Export
         uses: ./.github/actions/nextjs-build-export
