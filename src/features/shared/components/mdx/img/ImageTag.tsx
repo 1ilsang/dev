@@ -1,6 +1,7 @@
 import classNames from 'classnames';
 import { ExternalLink } from '~/shared/components/ExternalLink/ExternalLink';
 import { ZoomableImage } from '~/shared/components/modal/ZoomableImage';
+import { imageSizes } from '~/shared/helpers/mdx/imageSizes';
 
 export type ImageTagProps = {
   src: string;
@@ -71,5 +72,7 @@ const Img = ({ src, alt }: ImageTagProps) => (
     alt={alt}
     src={src}
     loading="lazy"
+    width={imageSizes[src]?.width}
+    height={imageSizes[src]?.height}
   />
 );
