@@ -661,6 +661,7 @@
           </button>
         </div>
       </div>
+      <p class="mt-4 mb-4">(...)</p>
       <p class="mt-4 mb-4">리허설에서도 PPT 때문에 제대로 혼났다.</p>
       <p class="mt-4 mb-4">
         돌아보면 원인은 하나였다.
@@ -776,7 +777,9 @@
         class="flex flex-row gap-1.75 px-4 py-1 rounded-lg max-w-full overflow-hidden mt-4 bg-blue-100 text-blue-800"
       >
         <div class="text-2xl pt-3.5" aria-hidden="true">ℹ️</div>
-        <div class="text-[0.95rem] pr-1 flex-1 min-w-0">
+        <div
+          class="text-[0.95rem] pr-1 flex-1 min-w-0 [&amp;_.underline-highlight-fade]:text-inherit [&amp;_.underline-highlight-fade]:decoration-current [&amp;_.underline-highlight-fade:hover]:decoration-current"
+        >
           <p class="mt-4 mb-4">
             실제로 공방MCP는 서버 대신 npx 기반의
             <a
