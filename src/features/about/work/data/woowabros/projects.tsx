@@ -124,7 +124,7 @@ export const WoowaAtelier: Project = {
           <Sentence value="피그마 가이드 링크를 전달하면 우아한공방 컴포넌트와 패턴이 반영된 코드 제안" />
           <Sentence>
             <ExternalLink
-              href="https://youtu.be/HTHcsVgI_CM?si=drfYedknEa0XdUCV&t=871"
+              href="https://youtu.be/HTHcsVgI_CM?si=xlzjPrnO1O8qhLHl&t=866"
               label="[우아콘 2025] 당연해진 디자인시스템, 그다음 이야기: AST와 MCP로 여는 미래"
             />
           </Sentence>
