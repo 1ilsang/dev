@@ -6,6 +6,7 @@ import {
 } from './img/ImageHorizonWrap';
 import { LeftTable } from './table/LeftTable';
 import { Callout } from '../Callout';
+import { QuoteCard } from '../QuoteCard';
 import { Typography } from '../Typography';
 
 /**
@@ -26,6 +27,9 @@ export const MDXEmbedComponents = ({ slug }: PostType) => {
     },
     Callout: (props) => {
       return <Callout {...props}>{props.children}</Callout>;
+    },
+    QuoteCard: (props) => {
+      return <QuoteCard {...props}>{props.children}</QuoteCard>;
     },
   };
 };

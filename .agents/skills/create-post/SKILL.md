@@ -249,6 +249,20 @@ MDX 본문에서 import 없이 바로 사용할 수 있는 컴포넌트들입니
 - `info` (파란색), `warning` (노란색), `error` (빨간색) 중 하나를 prop으로 전달
 - `className` prop으로 추가 스타일 가능 (예: `className="mt-4"`)
 
+#### `<QuoteCard>`
+
+누군가의 말이나 예전에 쓴 글을 그대로 옮길 때 씁니다. 짧은 참조는 마크다운 인용(`>`)을 씁니다.
+
+```mdx
+<QuoteCard source="2026년 3월, 사내 멘토링 신청서">
+
+옮길 내용
+
+</QuoteCard>
+```
+
+- `source`: 언제, 어디에 남긴 말인지 (선택)
+
 ## Instructions
 
 1. 사용자에게 다음을 확인합니다:
