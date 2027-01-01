@@ -10,7 +10,7 @@ import { slugList } from './post/utils';
 
 test.describe('posts', () => {
   test('Check all post count', () => {
-    const ALL_POST_COUNT = 41;
+    const ALL_POST_COUNT = 42;
     expect(slugList.length).toEqual(ALL_POST_COUNT);
   });
 

@@ -1,0 +1,1376 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "우아콘 2025 디자인시스템 MCP 발표 후기",
+    "description": "발표 준비 과정 및 디자인시스템 MCP를 만들며 배운 것들",
+    "image": "https://1ilsang.dev/posts/2025-woowacon/cover.webp",
+    "datePublished": "2026-01-01T19:40:16.000Z",
+    "dateModified": "2026-01-01T19:40:16.000Z",
+    "author": {
+      "@type": "Person",
+      "name": "1ilsang",
+      "url": "https://1ilsang.dev"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "1ilsang",
+      "url": "https://1ilsang.dev"
+    },
+    "url": "https://1ilsang.dev/post/2025-woowacon",
+    "keywords": ["developer", "career", "frontend", "mcp", "design-system"]
+  }
+</script>
+<progress
+  id="nav-progress"
+  class="[&amp;::-webkit-progress-bar]:bg-sub-blue fixed top-0 left-0 z-10 w-full h-[3px] appearance-none xl:right-0 xl:left-[calc((100vw-1280px)/2+256px)] xl:w-auto [&amp;::-webkit-progress-value]:bg-base-og"
+  aria-label="페이지 읽기 진행률"
+  value="0"
+  max="1"
+></progress>
+<nav
+  aria-label="메인 네비게이션"
+  class="fixed z-40 flex flex-wrap w-full justify-between justify-items-center max-xl:hover:animate-rainbow-water max-xl:hover:bg-nav max-xl:hover:bg-[length:400%_400%] xl:top-0 xl:left-0 xl:h-screen xl:w-[calc((100vw-1280px)/2+256px)] xl:flex-col xl:flex-nowrap xl:items-stretch xl:justify-start xl:border-r xl:border-base/40 xl:bg-sidebar xl:py-[40px] max-xl:shadow-nav max-xl:shadow-lg"
+>
+  <div class="hidden h-full w-[216px] xl:mr-5 xl:ml-auto xl:flex xl:flex-col">
+    <div class="ml-3 mb-4 flex items-center">
+      <a
+        aria-label="About 페이지로 이동"
+        class="mr-2 block w-8 h-8 mt-2 xl:w-12 xl:h-12 xl:mt-0 xl:mr-1"
+        href="/about"
+        ><img
+          class="border border-solid rounded-full w-full h-full border-white-blue"
+          src="/images/chul.webp"
+          alt="1ilsang"
+      /></a>
+      <div class="flex min-w-0 flex-col items-start justify-center">
+        <div
+          class="tracking-tight mr-6 xl:mr-0 text-2xl font-bold my-2 ml-3.5 xl:m-0"
+        >
+          <a
+            class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-1 hover:no-underline"
+            href="/"
+            ><span class="flex items-center gap-3"
+              ><span class="flex flex-col"
+                ><span>1ilsang.dev</span
+                ><span class="whitespace-nowrap text-xs font-normal text-dark"
+                  >Software Engineer</span
+                ></span
+              ></span
+            ></a
+          >
+        </div>
+      </div>
+    </div>
+    <ul class="flex flex-col gap-1">
+      <li>
+        <div
+          class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+        >
+          <a
+            class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+            href="/"
+            ><span class="flex items-center gap-3"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="m3 11 9-8 9 8"></path>
+                <path d="M5 10v10h14V10M9 20v-6h6v6"></path></svg
+              ><span class=""><span>Home</span></span></span
+            ></a
+          >
+        </div>
+      </li>
+      <li>
+        <div
+          class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+        >
+          <a
+            class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+            href="/posts"
+            ><span class="flex items-center gap-3"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="M6 3h9l4 4v14H6z"></path>
+                <path d="M14 3v5h5M9 12h6M9 16h6"></path></svg
+              ><span class=""><span>Posts</span></span></span
+            ></a
+          >
+        </div>
+        <ul aria-label="포스트 카테고리" class="mt-0.5 ml-[21px] py-1 pl-3">
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/javascript"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="m9 7-5 5 5 5M15 7l5 5-5 5"></path></svg
+              ><span class="truncate">JavaScript</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/rust"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <circle cx="12" cy="12" r="5"></circle>
+                <path
+                  d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"
+                ></path></svg
+              ><span class="truncate">Rust</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              aria-current="page"
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-base/60 bg-base/20 text-white"
+              href="/posts/activity"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="M3 12h4l2-6 4 12 2-6h6"></path></svg
+              ><span class="truncate">Activity</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/book"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="M4 5a3 3 0 0 1 3-2h5v17H7a3 3 0 0 0-3 2z"></path>
+                <path
+                  d="M20 5a3 3 0 0 0-3-2h-5v17h5a3 3 0 0 1 3 2z"
+                ></path></svg
+              ><span class="truncate">Book</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/retrospect"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <circle cx="12" cy="12" r="8"></circle>
+                <path d="M12 8v5l3 2M5 5 3 8"></path></svg
+              ><span class="truncate">Retrospect</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/tool"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path
+                  d="M14 6a4 4 0 0 0-5 5L3 17l4 4 6-6a4 4 0 0 0 5-5l-3 3-4-4z"
+                ></path></svg
+              ><span class="truncate">Tool</span></a
+            >
+          </li>
+          <li
+            class="relative before:absolute before:-left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:-left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-1/2"
+          >
+            <a
+              class="group flex min-w-0 items-center gap-2.5 border px-3 py-2 text-[13px] transition-colors border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              href="/posts/algorithm"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <circle cx="6" cy="5" r="2"></circle>
+                <circle cx="18" cy="12" r="2"></circle>
+                <circle cx="6" cy="19" r="2"></circle>
+                <path
+                  d="M8 5h3a3 3 0 0 1 3 3v1M8 19h3a3 3 0 0 0 3-3v-1"
+                ></path></svg
+              ><span class="truncate">Algorithm</span></a
+            >
+          </li>
+        </ul>
+      </li>
+      <li>
+        <div
+          class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+        >
+          <a
+            class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+            href="/tags"
+            ><span class="flex items-center gap-3"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <path d="M20 12 12 20 4 12V4h8z"></path>
+                <circle cx="9" cy="9" r="1.3"></circle></svg
+              ><span class=""><span>Tags</span></span></span
+            ></a
+          >
+        </div>
+      </li>
+      <li>
+        <div
+          class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+        >
+          <a
+            class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+            href="/about"
+            ><span class="flex items-center gap-3"
+              ><svg
+                aria-hidden="true"
+                class="h-[18px] w-[18px] flex-none"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+              >
+                <circle cx="12" cy="7" r="3"></circle>
+                <path d="M5 21v-2a7 7 0 0 1 14 0v2"></path></svg
+              ><span class=""><span>About</span></span></span
+            ></a
+          >
+        </div>
+      </li>
+    </ul>
+    <div class="mt-auto">
+      <button
+        type="button"
+        class="flex w-full cursor-pointer items-center gap-2 rounded-sm border border-base/40 px-3 py-2 text-left text-xs text-sub-blue transition-colors hover:border-base/70 hover:bg-base/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
+        aria-label="라이트 모드로 전환"
+      >
+        <svg
+          aria-hidden="true"
+          class="h-4 w-4 flex-none"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.7"
+          viewBox="0 0 24 24"
+        >
+          <circle cx="12" cy="12" r="4"></circle>
+          <path
+            d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+          ></path></svg
+        ><span
+          >라이트<!-- -->
+          모드</span
+        >
+      </button>
+      <p class="mt-4 border-t border-base/40 pt-5 text-xs text-dark">
+        © 1ilsang
+      </p>
+    </div>
+  </div>
+  <div class="flex w-full justify-between xl:hidden">
+    <div
+      class="tracking-tight mr-6 xl:mr-0 text-2xl font-bold my-2 ml-3.5 xl:m-0"
+    >
+      <a
+        class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+        href="/"
+        ><span class="flex items-center gap-3"
+          ><span class=""><span>1ilsang</span></span></span
+        ></a
+      >
+    </div>
+    <div class="flex">
+      <div
+        class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+      >
+        <a
+          class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+          href="/posts"
+          ><span class="flex items-center gap-3"
+            ><span class=""><span>Posts</span></span></span
+          ></a
+        >
+      </div>
+      <div
+        class="tracking-tight mr-6 xl:mr-0 text-xl mt-2.5 xl:mt-0 xl:text-[1rem]"
+      >
+        <a
+          class="xl:block xl:rounded-sm xl:border xl:border-transparent xl:py-2.5 xl:no-underline xl:transition-colors xl:hover:border-base/40 xl:hover:bg-base/10 xl:px-3 hover:underline"
+          href="/tags"
+          ><span class="flex items-center gap-3"
+            ><span class=""><span>Tags</span></span></span
+          ></a
+        >
+      </div>
+      <a
+        aria-label="About 페이지로 이동"
+        class="mr-2 block w-8 h-8 mt-2 xl:w-12 xl:h-12 xl:mt-0 xl:mr-1"
+        href="/about"
+        ><img
+          class="border border-solid rounded-full w-full h-full border-white-blue"
+          src="/images/chul.webp"
+          alt="1ilsang"
+      /></a>
+    </div>
+  </div>
+</nav>
+<section
+  id="main-content"
+  tabindex="-1"
+  class="h-auto min-h-full max-w-(--breakpoint-md) py-20 md:py-28 xl:pt-20 xl:pb-24 mx-4 min-[790px]:m-auto print:py-0 xl:!pb-6"
+>
+  <h1 class="text-4xl break-words md:text-6xl">
+    우아콘 2025 디자인시스템 MCP 발표 후기
+  </h1>
+  <section class="flex items-center mt-4">
+    <a
+      aria-label="About 페이지로 이동"
+      class="mr-2 block w-9 h-9 md:w-12 md:h-12"
+      href="/about"
+      ><img
+        class="border border-solid rounded-full w-full h-full border-sub-blue"
+        src="/images/chul.webp"
+        alt="1ilsang"
+    /></a>
+    <div>
+      <a class="text-lg" href="/about">1ilsang</a>
+      <div class="text-sm text-sub-blue">클라이밍 하실래염?</div>
+    </div>
+  </section>
+  <section class="flex flex-wrap items-end mt-2">
+    <a
+      class="text-highlight print:text-black hover:underline mr-2"
+      target="_self"
+      href="/tags/developer"
+      >#<!-- -->developer</a
+    ><a
+      class="text-highlight print:text-black hover:underline mr-2"
+      target="_self"
+      href="/tags/career"
+      >#<!-- -->career</a
+    ><a
+      class="text-highlight print:text-black hover:underline mr-2"
+      target="_self"
+      href="/tags/frontend"
+      >#<!-- -->frontend</a
+    ><a
+      class="text-highlight print:text-black hover:underline mr-2"
+      target="_self"
+      href="/tags/mcp"
+      >#<!-- -->mcp</a
+    ><a
+      class="text-highlight print:text-black hover:underline mr-2"
+      target="_self"
+      href="/tags/design-system"
+      >#<!-- -->design-system</a
+    >
+  </section>
+  <section class="flex items-center gap-2">
+    <div class="inline text-date-gray">
+      <span class="mr-1">Published</span
+      ><time datetime="2026-01-02 04:40">2026-01-02 04:40</time>
+    </div>
+    <span class="text-date-gray">·</span
+    ><span class="text-date-gray"
+      >5<!-- -->
+      min read</span
+    >
+  </section>
+  <section id="post-body-container" class="relative">
+    <div class="markdown">
+      <div class="img-container">
+        <div
+          class="flex justify-center mt-3 mb-3 w-full flex-col h-[600px] object-contain bg-transparent mt-10 min-h-[200px]"
+        >
+          <button
+            type="button"
+            class="block w-full border-none bg-transparent p-0 cursor-zoom-in"
+            aria-label="cover 확대"
+            data-zoomable="true"
+          >
+            <img
+              class="w-full object-contain max-h-[550px]"
+              src="/posts/2025-woowacon/cover.webp"
+              alt="cover"
+              loading="lazy"
+              width="1600"
+              height="1068"
+            />
+          </button>
+        </div>
+      </div>
+      <p class="mt-4 mb-4">
+        2025년 10월 28일, 우아콘에서 "당연해진 디자인시스템, 그다음 이야기:
+        AST와 MCP로 여는 미래"를 주제로 발표했다.
+      </p>
+      <p class="mt-4 mb-4">
+        <a
+          href="/post/2024-woowa-ignite"
+          class="underline-highlight-fade"
+          target="_blank"
+          rel="noreferrer noopener"
+          >2024년 이그나이트 후기</a
+        >에서 "2025 우아콘에서 좋은 내용으로 기술 발표를 하고 싶다"로 끝냈는데,
+        정말 하게 되었다. 많이 늦었지만 그 과정을 정리해 보려고 한다.
+      </p>
+      <h2
+        id="목차"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#목차"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >목차
+      </h2>
+      <ul class="min-[790px]:ml-6 ml-4 list-disc">
+        <li class="my-1.25">
+          <a
+            href="#%EC%A3%BC%EC%A0%9C-%EC%84%A0%EC%A0%95"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >주제 선정</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#%EC%8B%A4%ED%8C%A8%ED%95%9C-%EC%B2%AB-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >실패한 첫 발표 자료</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#%EB%AC%B8%EC%A0%9C%EB%B6%80%ED%84%B0-%EB%8B%A4%EC%8B%9C"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >문제부터 다시</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#mcp%EB%A5%BC-%EB%A7%8C%EB%93%A4%EB%A9%B0-%EB%B0%B0%EC%9A%B4-%EA%B2%83"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >MCP를 만들며 배운 것</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#%EB%B0%9C%ED%91%9C"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >발표</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#%EB%B0%9B%EC%9D%80-%EC%A7%88%EB%AC%B8"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >받은 질문</a
+          >
+        </li>
+        <li class="my-1.25">
+          <a
+            href="#%EB%A7%88%EC%B9%98%EB%A9%B0"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >마치며</a
+          >
+        </li>
+      </ul>
+      <h2
+        id="주제-선정"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#주제-선정"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >주제 선정
+      </h2>
+      <p class="mt-4 mb-4">
+        처음에는 pnpm 카탈로그로 모노레포의 의존성을 정리한 이야기를 떠올렸다.
+        그런데 그렇게 임팩트 있는 내용이 나올 것 같지 않아 접었다.
+      </p>
+      <p class="mt-4 mb-4">
+        당시는 막 AI가 부상하고, 사람들이 MCP라는 개념을 조금씩 이야기하기
+        시작하던 때였다.
+      </p>
+      <p class="mt-4 mb-4">
+        마침 나는 우아한형제들의 디자인시스템인 우아한공방을 개발하고 있었고,
+        우아한공방에는 고질적인 문제가 있었다. 서포트 문의는 많은데 대답은 늘
+        비슷했고, 정보는 여기저기 흩어져 있었다.
+        <u>MCP가 이 문제를 풀 기회로 보였다.</u>
+      </p>
+      <p class="mt-4 mb-4">
+        실제로 적용해 보니 결과가 마음에 들었고, 그 이야기로 발표까지 하게
+        되었다.
+      </p>
+      <p class="mt-4 mb-4">
+        함께 발표한 현아님이 앞부분에서 AST로 우아한공방이 얼마나 쓰이는지
+        분석한 이야기를 하고, 내가 뒷부분에서 MCP 이야기를 하기로 했다.
+      </p>
+      <h2
+        id="실패한-첫-발표-자료"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#실패한-첫-발표-자료"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >실패한 첫 발표 자료
+      </h2>
+      <p class="mt-4 mb-4">
+        처음 만든 자료는 실패였다. 당시에 적어 둔 메모를 옮겨 보면 이렇다.
+      </p>
+      <ul class="min-[790px]:ml-6 ml-4 list-disc">
+        <li class="my-1.25">
+          현아님 발표에서 내 발표로 넘어올 때 이어지는 맥락이 "생산성"이라는
+          단어밖에 없다.
+        </li>
+        <li class="my-1.25">전체 흐름이 따로 놀고 빌드업이 없다.</li>
+        <li class="my-1.25">사례만 가득하다. 인사이트를 주고 있나 이게?</li>
+        <li class="my-1.25">결론에서 앞부분의 분석 결과를 쓰지 않는다.</li>
+        <li class="my-1.25">이미지도 폰트도 중구난방이다.</li>
+        <li class="my-1.25">톤이 낮아서 지루하다.</li>
+      </ul>
+      <p class="mt-4 mb-4">리허설에서도 PPT 때문에 제대로 혼났다.</p>
+      <p class="mt-4 mb-4">
+        돌아보면 원인은 하나였다.
+        <u>나는 "내가 만든 것"을 순서대로 늘어놓고 있었다.</u> MCP 서버를
+        만들었고, 이런 기능이 있고, 이렇게 동작한다. 듣는 사람이 왜 이걸 들어야
+        하는지가 없었다.
+      </p>
+      <h2
+        id="문제부터-다시"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#문제부터-다시"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >문제부터 다시
+      </h2>
+      <p class="mt-4 mb-4">
+        그래서 만든 것을 잠시 치우고, 풀려던 문제부터 다시 적었다.
+      </p>
+      <ol class="min-[790px]:ml-6 ml-4 list-decimal">
+        <li class="my-1.25">우아한공방에 문의가 많이 들어온다.</li>
+        <li class="my-1.25">우아한공방과 연결이 끊어진 컴포넌트가 늘어난다.</li>
+      </ol>
+      <p class="mt-4 mb-4">
+        2024년 한 해에만 서포트 문의가 1,300건 가까이 들어왔고, 처리하는 웹
+        개발자는 많아야 네 명이었다. 일정 안에 답을 받지 못한 서비스 개발자는
+        직접 만들 수밖에 없다(이를 우리는 '연결이 끊어진 컴포넌트'라고 부른다).
+        우리는 그렇게 생긴 커스텀 컴포넌트를 "무적의 div"라고 불렀다.
+        디자인시스템을 아무리 업데이트해도 반영되지 않기 때문이다.
+      </p>
+      <p class="mt-4 mb-4">
+        두 문제는 현아님의 앞부분과도 그대로 이어졌다. 현아님이 이미 끊어진
+        컴포넌트를 찾아서 고치는 이야기를 한다면, 나는 이렇게 물으면 됐다.
+      </p>
+      <blockquote class="border-l-[0.25rem] border-base pl-4 text-sub-blue">
+        <p class="mt-4 mb-4">애초에 질문이 없으면 안 될까?</p>
+      </blockquote>
+      <p class="mt-4 mb-4">
+        문의를 들여다보니 대부분 버그나 사용법에 관한 것이었다. 컴포넌트만
+        90개가 넘고 가이드는 공식 문서, 스토리북, 피그마에 흩어져 있었다.
+        사용법을 묻는 건 당연했다. 그러니 할 일은 두 가지였다.
+      </p>
+      <ul class="min-[790px]:ml-6 ml-4 list-disc">
+        <li class="my-1.25">문의가 많다 → 흩어진 정보를 통합한다</li>
+        <li class="my-1.25">
+          연결이 끊어진다 → 맥락에 맞는 코드를 자동으로 만들어 준다
+        </li>
+      </ul>
+      <p class="mt-4 mb-4">
+        이렇게 문제와 답을 짝지어 놓고 하나씩 풀어 가니, 넣을 내용과 뺄 내용이
+        정해졌다.
+      </p>
+      <h2
+        id="mcp를-만들며-배운-것"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#mcp를-만들며-배운-것"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >MCP를 만들며 배운 것
+      </h2>
+      <p class="mt-4 mb-4">
+        발표에서 다룬 내용 중 다시 해도 도움이 될 것들만 추려 본다.
+      </p>
+      <h3
+        id="서버보다-데이터가-먼저다"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-2xl mt-8"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#서버보다-데이터가-먼저다"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >서버보다 데이터가 먼저다
+      </h3>
+      <p class="mt-4 mb-4">
+        MCP 서버를 만드는 것 자체는 어렵지 않았다. 공식 SDK가 잘 되어 있고,
+        요청을 받아 값을 내려 준다는 점에서 REST API 서버와 크게 다르지 않다.
+        중요한 건 <u>어떤 데이터를 내려 주느냐</u>였다.
+      </p>
+      <p class="mt-4 mb-4">
+        웹 문서를 <code>querySelector</code>로 긁으면 HTML 구조가 바뀔 때마다
+        깨진다. 그래서 마이크로소프트의
+        <a
+          href="https://github.com/microsoft/markitdown"
+          class="underline-highlight-fade"
+          target="_blank"
+          rel="noreferrer noopener"
+          >MarkItDown</a
+        >으로 마크다운을 뽑았다. 피그마 가이드도 PDF로 내보낸 뒤 같은 방법을
+        썼다. 스토리북의 예제와 사용법은 컴포넌트의 타입 선언에 이미 들어 있어서
+        빌드 결과를 그대로 묶었다.
+      </p>
+      <p class="mt-4 mb-4">
+        3년 동안 쌓아 온 문서와 타입이 그대로 MCP의 재료가 되었다.
+      </p>
+      <blockquote class="border-l-[0.25rem] border-base pl-4 text-sub-blue">
+        <p class="mt-4 mb-4">
+          실제로 공방MCP는 서버 대신 npx 기반의
+          <a
+            href="https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#stdio"
+            class="underline-highlight-fade"
+            target="_blank"
+            rel="noreferrer noopener"
+            >stdio</a
+          >로 빠르게 구축되었다.
+        </p>
+      </blockquote>
+      <h3
+        id="리소스만으로는-부족했다"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-2xl mt-8"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#리소스만으로는-부족했다"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >리소스만으로는 부족했다
+      </h3>
+      <p class="mt-4 mb-4">
+        처음에는 모은 문서를 MCP의 리소스(Resources)로 연결했다. 그런데
+        "우아한공방 MCP의 공통 규칙을 알려줘"라고 물으면 에이전트는 프로젝트
+        안의 문서를 뒤지다가 웹을 검색하겠다고 했다. 정작 MCP는 쓰지 않았다.
+      </p>
+      <p class="mt-4 mb-4">
+        그래서 툴(Tools)로 바꿨다. 툴의 설명에 예상 질문과 행동을 적고, 호출되면
+        안에서 리소스를 읽어 돌려준다. 단순하게 옮기면 이런 모양이다.
+      </p>
+      <figure data-rehype-pretty-code-figure="">
+        <pre
+          tabindex="0"
+          data-language="ts"
+          data-theme="github-light material-theme-palenight"
+        ><code data-language="ts" data-theme="github-light material-theme-palenight" style="display:grid"><span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">server</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#82AAFF">setRequestHandler</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">(ListToolsRequestSchema</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span><span style="--shiki-light:#D73A49;--shiki-dark:#C792EA"> async</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> ()</span><span style="--shiki-light:#D73A49;--shiki-dark:#C792EA"> =&gt;</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8"> (</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">{</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#F07178">  tools</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8"> [</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">    {</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#F07178">      name</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">get_rules</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#F07178">      description</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">디자인시스템의 공통 규칙을 물어보면 사용한다.</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#F07178">      inputSchema</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> {</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> type</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">object</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> properties</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> {}</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> },</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">    },</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">  ]</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">}</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">))</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">;</span></span>
+<span data-line=""> </span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">server</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#82AAFF">setRequestHandler</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">(CallToolRequestSchema</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span><span style="--shiki-light:#D73A49;--shiki-dark:#C792EA"> async</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> (</span><span style="--shiki-light:#E36209;--shiki-light-font-style:inherit;--shiki-dark:#BABED8;--shiki-dark-font-style:italic">request</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">)</span><span style="--shiki-light:#D73A49;--shiki-dark:#C792EA"> =&gt;</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> {</span></span>
+<span data-line=""><span style="--shiki-light:#D73A49;--shiki-light-font-style:inherit;--shiki-dark:#89DDFF;--shiki-dark-font-style:italic">  if</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> (</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">request</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">params</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">name</span><span style="--shiki-light:#D73A49;--shiki-dark:#89DDFF"> ===</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">get_rules</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">) </span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">{</span></span>
+<span data-line=""><span style="--shiki-light:#D73A49;--shiki-dark:#C792EA">    const</span><span style="--shiki-light:#005CC5;--shiki-dark:#BABED8"> text</span><span style="--shiki-light:#D73A49;--shiki-dark:#89DDFF"> =</span><span style="--shiki-light:#D73A49;--shiki-light-font-style:inherit;--shiki-dark:#89DDFF;--shiki-dark-font-style:italic"> await</span><span style="--shiki-light:#6F42C1;--shiki-dark:#82AAFF"> readFile</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">(</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">rules/common.md</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">utf-8</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">)</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">;</span></span>
+<span data-line=""><span style="--shiki-light:#D73A49;--shiki-light-font-style:inherit;--shiki-dark:#89DDFF;--shiki-dark-font-style:italic">    return</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> {</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> content</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> [</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">{</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178"> type</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">:</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF"> '</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">text</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">'</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">,</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8"> text</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF"> }</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">] </span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">};</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">  }</span></span>
+<span data-line=""><span style="--shiki-light:#D73A49;--shiki-light-font-style:inherit;--shiki-dark:#89DDFF;--shiki-dark-font-style:italic">  throw</span><span style="--shiki-light:#D73A49;--shiki-dark:#89DDFF"> new</span><span style="--shiki-light:#6F42C1;--shiki-dark:#82AAFF"> Error</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">(</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">`</span><span style="--shiki-light:#032F62;--shiki-dark:#C3E88D">Unknown tool: </span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">${</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">request</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">params</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">.</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">name</span><span style="--shiki-light:#032F62;--shiki-dark:#89DDFF">}`</span><span style="--shiki-light:#24292E;--shiki-dark:#F07178">)</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">;</span></span>
+<span data-line=""><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">}</span><span style="--shiki-light:#24292E;--shiki-dark:#BABED8">)</span><span style="--shiki-light:#24292E;--shiki-dark:#89DDFF">;</span></span></code></pre>
+      </figure>
+      <p class="mt-4 mb-4">
+        같은 질문을 다시 하니 이번에는 툴을 정확하게 호출했다.
+      </p>
+      <h3
+        id="사람은-이름을-정확히-부르지-않는다"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-2xl mt-8"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#사람은-이름을-정확히-부르지-않는다"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >사람은 이름을 정확히 부르지 않는다
+      </h3>
+      <p class="mt-4 mb-4">
+        얼럿, Alert, 알럿. 같은 컴포넌트를 부르는 말이 사람마다 달랐다. 오타도
+        있다. "우공방 데이터 피커 설명해 줘"라고 하면 데이트 피커를 찾지 못했다.
+      </p>
+      <p class="mt-4 mb-4">
+        <a
+          href="https://ko.wikipedia.org/wiki/%EB%A0%88%EB%B2%A4%EC%8A%88%ED%83%80%EC%9D%B8_%EA%B1%B0%EB%A6%AC"
+          class="underline-highlight-fade"
+          target="_blank"
+          rel="noreferrer noopener"
+          >레벤슈타인 거리</a
+        >
+        알고리즘과 한영 매칭으로 비슷한 이름을 찾아 주는 툴을 추가했다. 그러자
+        에이전트가 첫 검색에 실패하면 스스로 비슷한 이름을 찾아 다시 물었다.
+        <u>에러만 돌려주지 말고 다음에 할 일을 알 수 있게 해 주면</u> 에이전트가
+        알아서 이어 간다.
+      </p>
+      <h3
+        id="정보를-준다고-쓸-줄-아는-건-아니다"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-2xl mt-8"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#정보를-준다고-쓸-줄-아는-건-아니다"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >정보를 준다고 쓸 줄 아는 건 아니다
+      </h3>
+      <p class="mt-4 mb-4">
+        정보를 다 모았으니 코드 생성은 금방 될 줄 알았지만 아니었다. 에이전트는
+        재료를 받았지만 어떻게 조합해야 하는지 몰랐다.
+      </p>
+      <p class="mt-4 mb-4">
+        그래서 가이드라인을 썼다. 대시보드 페이지는 어떤 컴포넌트로 구성하는지,
+        금액은 어떻게 적는지, 이런 상황에는 HTML <code>input</code> 대신 어떤
+        컴포넌트를 써야 하는지. 사람에게 설명하듯 적었다.
+      </p>
+      <p class="mt-4 mb-4">
+        마지막으로 툴을 여러 번 이어서 부르는 작업은 프롬프트(Prompts)로 묶었다.
+        버전 마이그레이션이 그랬다. 서비스 개발자가 코드모드의 옵션을 몰라도,
+        에이전트가 지침을 따라 필요한 옵션을 골라 실행한다.
+      </p>
+      <p class="mt-4 mb-4">정리하면 이렇다.</p>
+      <table class="mb-4 w-full table-fixed break-words text-white">
+        <thead>
+          <tr>
+            <th>개념</th>
+            <th>우리가 쓴 방법</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>리소스</td>
+            <td>흩어진 문서와 타입을 모아 둔 재료</td>
+          </tr>
+          <tr>
+            <td>툴</td>
+            <td>재료를 꺼내 가공해 주는 행동</td>
+          </tr>
+          <tr>
+            <td>프롬프트</td>
+            <td>여러 행동을 어떤 순서로 할지 적은 지침서</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2
+        id="발표"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#발표"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >발표
+      </h2>
+      <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/HTHcsVgI_CM?start=866"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen=""
+      ></iframe>
+      <p class="mt-4 mb-4">
+        전날까지 내용을 계속 바꿨다(모두 그러시죠..?ㅠㅠ). 바꿀수록 더 불안했다.
+      </p>
+      <p class="mt-4 mb-4">
+        막상 발표 당일엔 발표 중에 장비 이슈로 진행이 멈추는 일도 있었다. 흐름이
+        끊기니 바로 멘붕이 왔다.
+      </p>
+      <p class="mt-4 mb-4">
+        그래도 끝까지 할 수 있었던 건 함께 준비한 현아님과 팀원분들이 많이
+        도와주신 덕분이다(장표를 열심히 도와준 현승님 정말 감동이었다). 그리고
+        나는 PPT를 진짜 못 만드는 것 같다.
+      </p>
+      <h2
+        id="받은-질문"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#받은-질문"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >받은 질문
+      </h2>
+      <p class="mt-4 mb-4">
+        끝나고 질문을 스무 개 가까이 받았다. 기억에 남는 것을 몇 개 옮겨 본다.
+      </p>
+      <p class="mt-4 mb-4"><strong>할루시네이션은 없었나요?</strong></p>
+      <p class="mt-4 mb-4">
+        비슷한 질문이 두 번 나왔다. 우리가 한 일은 에이전트가 추측할 여지를
+        줄이는 것이었다. 툴을 부르게 해서 실제 문서를 읽히고, 이름을 못 찾으면
+        비슷한 후보를 주고, 조합하는 방법은 가이드라인으로 적었다.
+      </p>
+      <p class="mt-4 mb-4"><strong>생성한 코드는 어떻게 평가하나요?</strong></p>
+      <p class="mt-4 mb-4">
+        디자인 "시스템"이기 때문에 생성한 코드에도 결국 틀이 있다. 그래서 그
+        틀과 얼마나 비슷한지, 우리의 베스트 프랙티스와 얼마나 가까운지를 많이
+        본다.
+      </p>
+      <p class="mt-4 mb-4">
+        비교할 기준이 있어서 가능한 방법이다. 우아한공방은 플레이그라운드로 많은
+        예제와 바리에이션을 제공하고 있었고, 이것이 기준이 되어 주었다.
+      </p>
+      <p class="mt-4 mb-4">
+        <strong
+          >디자인시스템을 쓰지 않는 부서에는 계속 권하는 방법밖에
+          없나요?</strong
+        >
+      </p>
+      <p class="mt-4 mb-4">
+        이번 발표 전체가 이 질문에 대한 답이었던 것 같다. 권하기 전에, 쓰지 않는
+        이유부터 줄이는 게 좋은 것 같다. 내 일을 줄여준다는데 마다할 이유가
+        있을까? 찾기 어려워서 안 쓴다면 찾아 주면 된다.
+      </p>
+      <h2
+        id="마치며"
+        class="font-semibold leading-snug pb-0.5 pt-6 mb-2 group text-3xl mt-12 border-b border-base/50"
+      >
+        <a
+          aria-hidden="true"
+          tabindex="-1"
+          href="#마치며"
+          aria-label="이 섹션 링크"
+          ><span
+            class="icon icon-link opacity-0 group-hover:opacity-100 ease-in-out transition-opacity duration-300 before:absolute before:w-[40px] before:left-[-25px] before:content-[&quot;⧉&quot;] before:text-sub-blue before:mr-2"
+          ></span></a
+        >마치며
+      </h2>
+      <p class="mt-4 mb-4">
+        발표를 하면 늘 아쉽다고 느낀다. 많이 절기도 했고 더 빨리 준비할걸..
+        아쉽기도 했지만 결국 했다는 것에 의의를 두고 싶다.
+      </p>
+      <p class="mt-4 mb-4">
+        발표 후 일이 더 많이 늘어났다. 어쩌면 AI의 흐름을 제대로 타기 시작한 것
+        같다. 우리는 MCP만으로 모든 데이터를 주기는 어렵다고 판단했고 자체
+        지식베이스를 만들게 된다. 이 일은 2026년의 큰 축이 되었는데, 기회가 되면
+        따로 정리해 보려고 한다.
+      </p>
+      <p class="mt-4 mb-4">다음 발표를 준비할 때는 이것부터 하려고 한다.</p>
+      <ul class="min-[790px]:ml-6 ml-4 list-disc">
+        <li class="my-1.25">
+          만든 것을 적기 전에 풀려던 문제를 한 문장으로 적는다.
+        </li>
+        <li class="my-1.25">
+          자료는 일주일 전에 끝내고, 남은 시간에는 리허설만 한다.
+        </li>
+        <li class="my-1.25">결과를 보여줄 숫자는 처음부터 준비한다.</li>
+      </ul>
+      <p class="mt-4 mb-4">
+        이 여정을 함께 걸어 준 현아님과 현승님께 다시 한번 따뜻한 감사를 전하며,
+        오늘의 기록을 마무리한다.
+      </p>
+    </div>
+    <aside
+      class="absolute top-0 inline-block h-full break-words left-full max-xl:hidden"
+      aria-label="목차"
+    >
+      <div
+        class="sticky top-32 ml-9 w-[216px] min-[1320px]:top-48 min-[1320px]:ml-20"
+      >
+        <p class="mb-2 px-3 text-[10px] tracking-[0.18em] text-dark uppercase">
+          On this page
+        </p>
+        <ul>
+          <li class="relative select-none">
+            <a
+              id="목차"
+              href="#목차"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >목차</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="주제-선정"
+              href="#주제-선정"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >주제 선정</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="실패한-첫-발표-자료"
+              href="#실패한-첫-발표-자료"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >실패한 첫 발표 자료</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="문제부터-다시"
+              href="#문제부터-다시"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >문제부터 다시</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="mcp를-만들며-배운-것"
+              href="#mcp를-만들며-배운-것"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >MCP를 만들며 배운 것</span
+              ></a
+            >
+          </li>
+          <li
+            class="relative select-none before:absolute before:left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              id="서버보다-데이터가-먼저다"
+              href="#서버보다-데이터가-먼저다"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors py-1.5 pr-3 pl-8 text-xs border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >서버보다 데이터가 먼저다</span
+              ></a
+            >
+          </li>
+          <li
+            class="relative select-none before:absolute before:left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              id="리소스만으로는-부족했다"
+              href="#리소스만으로는-부족했다"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors py-1.5 pr-3 pl-8 text-xs border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >리소스만으로는 부족했다</span
+              ></a
+            >
+          </li>
+          <li
+            class="relative select-none before:absolute before:left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-full"
+          >
+            <a
+              id="사람은-이름을-정확히-부르지-않는다"
+              href="#사람은-이름을-정확히-부르지-않는다"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors py-1.5 pr-3 pl-8 text-xs border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >사람은 이름을 정확히 부르지 않는다</span
+              ></a
+            >
+          </li>
+          <li
+            class="relative select-none before:absolute before:left-3 before:top-0 before:w-px before:bg-base/50 after:absolute after:left-3 after:top-1/2 after:h-px after:w-3 after:bg-base/50 before:h-1/2"
+          >
+            <a
+              id="정보를-준다고-쓸-줄-아는-건-아니다"
+              href="#정보를-준다고-쓸-줄-아는-건-아니다"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors py-1.5 pr-3 pl-8 text-xs border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >정보를 준다고 쓸 줄 아는 건 아니다</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="발표"
+              href="#발표"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >발표</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="받은-질문"
+              href="#받은-질문"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >받은 질문</span
+              ></a
+            >
+          </li>
+          <li class="relative select-none">
+            <a
+              id="마치며"
+              href="#마치며"
+              class="group flex w-full cursor-pointer items-start border text-left leading-snug transition-colors gap-2 px-3 py-2 text-[13px] border-transparent text-sub-blue hover:border-base/40 hover:bg-base/10 hover:text-white"
+              ><span aria-hidden="true" class="flex-none text-dark">#</span
+              ><span
+                class="line-clamp-2 origin-left transition-[color,scale] duration-300 ease-out motion-reduce:transition-none scale-100"
+                >마치며</span
+              ></a
+            >
+          </li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+  <a
+    class="inline-block text-highlight leading-[1.1] after:transition-[width] after:duration-500 ease-in-out hover:after:w-[100%] after:w-0 after:block after:h-[1px] print:text-black print:underline after:bg-highlight after:content-[&quot;&quot;] mt-24 [&amp;&amp;]:text-transparent bg-rainbow-water bg-clip-text bg-[length:400%_400%] animate-rainbow-water"
+    href="https://github.com/1ilsang/dev/issues/new?labels=🧊 comment&amp;assignees=1ilsang&amp;title=[🧊] %EC%9A%B0%EC%95%84%EC%BD%98%202025%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%8B%9C%EC%8A%A4%ED%85%9C%20MCP%20%EB%B0%9C%ED%91%9C%20%ED%9B%84%EA%B8%B0&amp;body=&lt;!-- 환영합니다. 이슈 남겨주시면 빠르게 답변드리겠습니다. 🙇 --&gt;"
+    rel="noopener noreferrer"
+    target="_blank"
+    >📮 이 포스트에 관심 있으신가요? 이슈를 남겨주세요! 👍</a
+  >
+  <div class="flex items-center mt-4">
+    <iframe
+      class="border-0 rounded-md cursor-pointer object-contain hover:animate-bouncing"
+      src="https://github.com/sponsors/1ilsang/button"
+      title="Sponsor 1ilsang"
+      height="32"
+      width="114"
+    ></iframe>
+  </div>
+  <nav
+    aria-label="글 이동"
+    class="mt-16 pt-4 border-t border-white-blue border-dashed"
+  >
+    <div class="flex justify-between gap-4">
+      <a
+        class="group flex flex-col gap-1 max-w-[45%] hover:text-highlight duration-300 items-start text-left"
+        aria-label="이전 글: npm is 패키지 공급망 공격 분석"
+        href="/post/is-supply-chain-attack"
+        ><span class="text-sm text-date-gray">← 이전 글</span
+        ><span class="title-underline">npm is 패키지 공급망 공격 분석</span></a
+      >
+      <div></div>
+    </div>
+  </nav>
+  <section aria-labelledby="related-posts-heading" class="mt-12 mb-12 xl:mb-0">
+    <h2 id="related-posts-heading" class="text-2xl mb-4">더 보기</h2>
+    <ul>
+      <li
+        class="px-1 md:px-4 py-3 mb-1 md:rounded-sm hover:bg-rainbow-water hover:animate-rainbow-water hover:bg-[length:400%_400%] group overflow-hidden transform-gpu duration-300"
+      >
+        <a
+          class="flex flex-col items-center md:flex-row"
+          aria-describedby="related-post-2024-woowa-ignite-description"
+          href="/post/2024-woowa-ignite"
+          ><div
+            class="relative mr-4 overflow-hidden border rounded-sm h-24 w-44 min-w-44 border-white-blue"
+          >
+            <img
+              class="object-cover w-full h-full transition duration-500 group-hover:scale-105 transform-gpu"
+              src="/posts/2024-woowa-ignite/thumbnail.webp"
+              alt=""
+              loading="lazy"
+              width="176"
+              height="96"
+            />
+          </div>
+          <div class="w-full mt-2 md:mt-0">
+            <h3
+              class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
+            >
+              우아콘 이그나이트 - 오픈소스 참여 경험 발표 후기
+            </h3>
+            <p
+              id="related-post-2024-woowa-ignite-description"
+              class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
+            >
+              발표 준비 과정과 생각 정리
+            </p>
+            <time
+              class="text-sub-blue group-hover:text-on-vibrant"
+              datetime="2025-01-05 21:24"
+              >2025-01-05 21:24</time
+            >
+          </div></a
+        >
+      </li>
+      <li
+        class="px-1 md:px-4 py-3 mb-1 md:rounded-sm hover:bg-rainbow-water hover:animate-rainbow-water hover:bg-[length:400%_400%] group overflow-hidden transform-gpu duration-300"
+      >
+        <a
+          class="flex flex-col items-center md:flex-row"
+          aria-describedby="related-post-inflearn-meetup-03-dev-career-description"
+          href="/post/inflearn-meetup-03-dev-career"
+          ><div
+            class="relative mr-4 overflow-hidden border rounded-sm h-24 w-44 min-w-44 border-white-blue"
+          >
+            <img
+              class="object-cover w-full h-full transition duration-500 group-hover:scale-105 transform-gpu"
+              src="/posts/inflearn-meetup-03-dev-career/cover.webp"
+              alt=""
+              loading="lazy"
+              width="176"
+              height="96"
+            />
+          </div>
+          <div class="w-full mt-2 md:mt-0">
+            <h3
+              class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
+            >
+              인프런 판교 퇴근길 밋업 - 개발자 커리어 후기
+            </h3>
+            <p
+              id="related-post-inflearn-meetup-03-dev-career-description"
+              class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
+            >
+              한기용님의 실리콘밸리에서 인정받는 개발자의 특징 10가지 소개
+            </p>
+            <time
+              class="text-sub-blue group-hover:text-on-vibrant"
+              datetime="2024-06-08 18:30"
+              >2024-06-08 18:30</time
+            >
+          </div></a
+        >
+      </li>
+      <li
+        class="px-1 md:px-4 py-3 mb-1 md:rounded-sm hover:bg-rainbow-water hover:animate-rainbow-water hover:bg-[length:400%_400%] group overflow-hidden transform-gpu duration-300"
+      >
+        <a
+          class="flex flex-col items-center md:flex-row"
+          aria-describedby="related-post-leetcode-hard-42-description"
+          href="/post/leetcode-hard-42"
+          ><div
+            class="relative mr-4 overflow-hidden border rounded-sm h-24 w-44 min-w-44 border-white-blue"
+          >
+            <img
+              class="object-cover w-full h-full transition duration-500 group-hover:scale-105 transform-gpu"
+              src="/posts/leetcode-hard-42/cover.webp"
+              alt=""
+              loading="lazy"
+              width="176"
+              height="96"
+            />
+          </div>
+          <div class="w-full mt-2 md:mt-0">
+            <span class="text-xs text-date-gray mb-1 block"
+              >다른 주제 탐색</span
+            >
+            <h3
+              class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
+            >
+              [LeetCode] 42. Trapping Rain Water
+            </h3>
+            <p
+              id="related-post-leetcode-hard-42-description"
+              class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
+            >
+              2차원 좌표의 영역을 빠르게 구해보자
+            </p>
+            <time
+              class="text-sub-blue group-hover:text-on-vibrant"
+              datetime="2023-10-14 17:10"
+              >2023-10-14 17:10</time
+            >
+          </div></a
+        >
+      </li>
+      <li
+        class="px-1 md:px-4 py-3 mb-1 md:rounded-sm hover:bg-rainbow-water hover:animate-rainbow-water hover:bg-[length:400%_400%] group overflow-hidden transform-gpu duration-300"
+      >
+        <a
+          class="flex flex-col items-center md:flex-row"
+          aria-describedby="related-post-storybook7-description"
+          href="/post/storybook7"
+          ><div
+            class="relative mr-4 overflow-hidden border rounded-sm h-24 w-44 min-w-44 border-white-blue"
+          >
+            <img
+              class="object-cover w-full h-full transition duration-500 group-hover:scale-105 transform-gpu"
+              src="/posts/storybook7/cover.webp"
+              alt=""
+              loading="lazy"
+              width="176"
+              height="96"
+            />
+          </div>
+          <div class="w-full mt-2 md:mt-0">
+            <span class="text-xs text-date-gray mb-1 block"
+              >다른 주제 탐색</span
+            >
+            <h3
+              class="text-xl mb-1.5 title-underline transform-gpu group-hover:text-on-vibrant"
+            >
+              Storybook 7.0 살펴보기
+            </h3>
+            <p
+              id="related-post-storybook7-description"
+              class="text-white-blue group-hover:text-on-vibrant line-clamp-2"
+            >
+              7버전은 무엇이 달라졌을까?
+            </p>
+            <time
+              class="text-sub-blue group-hover:text-on-vibrant"
+              datetime="2023-08-13 19:17"
+              >2023-08-13 19:17</time
+            >
+          </div></a
+        >
+      </li>
+    </ul>
+  </section>
+</section>
+<!--$--><!--/$-->
