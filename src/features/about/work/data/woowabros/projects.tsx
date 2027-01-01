@@ -91,8 +91,8 @@ export const WoowaAtelier: Project = {
       <Section top>
         CLAYDesign 리딩
         <Paragraph>
-          <Sentence value="프롬프트를 통해 배민 화면을 그리는 사내 생성형 UI 빌더" />
-          <Sentence value="파트 리더로서 주도적으로 프로덕트 개발 및 리딩" />
+          <Sentence value="자연어 프롬프트로 배민 UI를 자동 생성하는 사내 생성형 UI 빌더 구축" />
+          <Sentence value="파트 리더로서 프로덕트 기획·개발 전반의 아키텍처 설계 및 리딩" />
           <Sentence>
             <ExternalLink
               href="https://deliveryhero.jobs/blog/how-we-actually-design-with-ai-at-baemin-building-claydesign-an-in-house-generative-ui-builder/"
