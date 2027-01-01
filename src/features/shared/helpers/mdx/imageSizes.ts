@@ -15,6 +15,7 @@ export const imageSizes: Record<string, { width: number; height: number }> = {
   '/posts/2025-woowacon/cover.webp': { width: 1600, height: 1068 },
   '/posts/2025-woowacon/slide.webp': { width: 1600, height: 926 },
   '/posts/2025/cover.webp': { width: 1600, height: 900 },
+  '/posts/2025/goods.webp': { width: 1600, height: 1195 },
   '/posts/2026-ai-native-team/claydesign.webp': { width: 1600, height: 1026 },
   '/posts/2026-ai-native-team/cover.webp': { width: 1600, height: 1026 },
   '/posts/2026-ai-native-team/webinar.webp': { width: 1600, height: 738 },
