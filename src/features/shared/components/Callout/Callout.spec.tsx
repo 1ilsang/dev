@@ -27,6 +27,22 @@ describe('Callout Component', () => {
     });
   });
 
+  describe('links', () => {
+    it('should follow the callout text color', () => {
+      render(
+        <Callout info>
+          <a className="underline-highlight-fade" href="https://example.com">
+            link
+          </a>
+        </Callout>,
+      );
+      expect(screen.getByRole('link').parentElement).toHaveClass(
+        '[&_.underline-highlight-fade]:text-inherit',
+        '[&_.underline-highlight-fade]:decoration-current',
+      );
+    });
+  });
+
   describe('info callout', () => {
     it('should display info icon when info prop is true', () => {
       render(<Callout info>Info message</Callout>);

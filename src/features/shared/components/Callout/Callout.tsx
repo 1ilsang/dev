@@ -39,7 +39,17 @@ export const Callout = ({
       )}
     >
       <Type type={type} />
-      <div className="text-[0.95rem] pr-1 flex-1 min-w-0">{children}</div>
+      {/* 링크의 하이라이트 색은 밝은 배경에서 보이지 않아 콜아웃의 글자색을 따른다. */}
+      <div
+        className={classNames(
+          'text-[0.95rem] pr-1 flex-1 min-w-0',
+          '[&_.underline-highlight-fade]:text-inherit',
+          '[&_.underline-highlight-fade]:decoration-current',
+          '[&_.underline-highlight-fade:hover]:decoration-current',
+        )}
+      >
+        {children}
+      </div>
     </div>
   );
 };
