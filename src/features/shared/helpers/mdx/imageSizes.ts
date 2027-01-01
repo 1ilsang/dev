@@ -13,6 +13,7 @@ export const imageSizes: Record<string, { width: number; height: number }> = {
   '/posts/2024-woowa-ignite/selected.webp': { width: 1524, height: 754 },
   '/posts/2024-woowa-ignite/thumbnail.webp': { width: 800, height: 417 },
   '/posts/2025-woowacon/cover.webp': { width: 1600, height: 1068 },
+  '/posts/2025-woowacon/slide.webp': { width: 1600, height: 926 },
   '/posts/array-prototype-sort/ECMA2019-stable.webp': { width: 2368, height: 432 },
   '/posts/array-prototype-sort/cover-large.webp': { width: 1162, height: 650 },
   '/posts/array-prototype-sort/cover.webp': { width: 406, height: 348 },
