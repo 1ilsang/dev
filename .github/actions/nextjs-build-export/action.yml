@@ -19,7 +19,8 @@ runs:
           .next
           out
           public
-        key: ${{ runner.os }}-nextjs-store-${{ hashFiles('**/pnpm-lock.yaml') }}-${{ hashFiles('**.[jt]s', '**.[jt]sx', '**.mdx', '**.md', '**.html', '**.png') }}-${{ inputs.e2e == 'true' && 'e2e' || 'default' }}
+        # '**.ts'는 맨 위 폴더만 잡아, src나 _posts를 고쳐도 예전 빌드를 다시 썼다. 폴더를 직접 적는다.
+        key: ${{ runner.os }}-nextjs-store-${{ hashFiles('**/pnpm-lock.yaml') }}-${{ hashFiles('src/**', '_posts/**', 'public/**', 'scripts/**', '*.js', '*.cjs', '*.mjs', '*.ts', '*.json') }}-${{ inputs.e2e == 'true' && 'e2e' || 'default' }}
         restore-keys: |
           ${{ runner.os }}-nextjs-store-${{ hashFiles('**/pnpm-lock.yaml') }}-
       id: cache-nextjs-build
