@@ -37,20 +37,21 @@ import * as _25 from '_posts/js/use-transition/docs.mdx';
 import * as _26 from '_posts/js/visual-regression-test/docs.mdx';
 import * as _27 from '_posts/js/vite-dev-server/docs.mdx';
 import * as _28 from '_posts/retrospect/2023/docs.mdx';
-import * as _29 from '_posts/rust/udemy-rust-programming/docs.mdx';
-import * as _30 from '_posts/tool/mac-init-apps/docs.mdx';
-import * as _31 from '_posts/activity/mdn/mdn-contributing-translations/docs.mdx';
-import * as _32 from '_posts/activity/mdn/mdn-ko-organizer/docs.mdx';
-import * as _33 from '_posts/activity/remote-work/bali-remote-work/docs.mdx';
-import * as _34 from '_posts/activity/remote-work/jeju-remote-work/docs.mdx';
-import * as _35 from '_posts/algorithm/goorm/goorm-195687/docs.mdx';
-import * as _36 from '_posts/algorithm/goorm/goorm-195692/docs.mdx';
-import * as _37 from '_posts/algorithm/goorm/goorm-195693/docs.mdx';
-import * as _38 from '_posts/algorithm/goorm/goorm-195696/docs.mdx';
-import * as _39 from '_posts/algorithm/goorm/goorm-195698/docs.mdx';
-import * as _40 from '_posts/algorithm/leetcode/easy/leetcode-easy-2727/docs.mdx';
-import * as _41 from '_posts/algorithm/leetcode/hard/leetcode-hard-42/docs.mdx';
-import * as _42 from '_posts/algorithm/leetcode/medium/leetcode-medium-238/docs.mdx';
+import * as _29 from '_posts/retrospect/2025/docs.mdx';
+import * as _30 from '_posts/rust/udemy-rust-programming/docs.mdx';
+import * as _31 from '_posts/tool/mac-init-apps/docs.mdx';
+import * as _32 from '_posts/activity/mdn/mdn-contributing-translations/docs.mdx';
+import * as _33 from '_posts/activity/mdn/mdn-ko-organizer/docs.mdx';
+import * as _34 from '_posts/activity/remote-work/bali-remote-work/docs.mdx';
+import * as _35 from '_posts/activity/remote-work/jeju-remote-work/docs.mdx';
+import * as _36 from '_posts/algorithm/goorm/goorm-195687/docs.mdx';
+import * as _37 from '_posts/algorithm/goorm/goorm-195692/docs.mdx';
+import * as _38 from '_posts/algorithm/goorm/goorm-195693/docs.mdx';
+import * as _39 from '_posts/algorithm/goorm/goorm-195696/docs.mdx';
+import * as _40 from '_posts/algorithm/goorm/goorm-195698/docs.mdx';
+import * as _41 from '_posts/algorithm/leetcode/easy/leetcode-easy-2727/docs.mdx';
+import * as _42 from '_posts/algorithm/leetcode/hard/leetcode-hard-42/docs.mdx';
+import * as _43 from '_posts/algorithm/leetcode/medium/leetcode-medium-238/docs.mdx';
 
 export const mdxMap: Record<string, unknown> = {
   'activity/2024-woowa-ignite': _0,
@@ -82,18 +83,19 @@ export const mdxMap: Record<string, unknown> = {
   'js/visual-regression-test': _26,
   'js/vite-dev-server': _27,
   'retrospect/2023': _28,
-  'rust/udemy-rust-programming': _29,
-  'tool/mac-init-apps': _30,
-  'activity/mdn/mdn-contributing-translations': _31,
-  'activity/mdn/mdn-ko-organizer': _32,
-  'activity/remote-work/bali-remote-work': _33,
-  'activity/remote-work/jeju-remote-work': _34,
-  'algorithm/goorm/goorm-195687': _35,
-  'algorithm/goorm/goorm-195692': _36,
-  'algorithm/goorm/goorm-195693': _37,
-  'algorithm/goorm/goorm-195696': _38,
-  'algorithm/goorm/goorm-195698': _39,
-  'algorithm/leetcode/easy/leetcode-easy-2727': _40,
-  'algorithm/leetcode/hard/leetcode-hard-42': _41,
-  'algorithm/leetcode/medium/leetcode-medium-238': _42,
+  'retrospect/2025': _29,
+  'rust/udemy-rust-programming': _30,
+  'tool/mac-init-apps': _31,
+  'activity/mdn/mdn-contributing-translations': _32,
+  'activity/mdn/mdn-ko-organizer': _33,
+  'activity/remote-work/bali-remote-work': _34,
+  'activity/remote-work/jeju-remote-work': _35,
+  'algorithm/goorm/goorm-195687': _36,
+  'algorithm/goorm/goorm-195692': _37,
+  'algorithm/goorm/goorm-195693': _38,
+  'algorithm/goorm/goorm-195696': _39,
+  'algorithm/goorm/goorm-195698': _40,
+  'algorithm/leetcode/easy/leetcode-easy-2727': _41,
+  'algorithm/leetcode/hard/leetcode-hard-42': _42,
+  'algorithm/leetcode/medium/leetcode-medium-238': _43,
 };
