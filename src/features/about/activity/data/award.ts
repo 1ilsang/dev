@@ -3,7 +3,7 @@ import { ActivityType, type Activity } from '../models';
 export const award: Activity[] = [
   {
     name: '오픈소스 컨트리뷰션 Node.js - 과학기술정보통신부 장관상',
-    url: 'https://www.oss.kr/notice/show/b6c4ed79-6435-444b-b4b0-debbb041354f',
+    url: 'https://www.oss.kr/pages/10/215',
     startDate: 1731596400000,
     endDate: 1731596400000,
   },
