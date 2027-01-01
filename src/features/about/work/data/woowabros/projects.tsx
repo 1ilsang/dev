@@ -89,7 +89,31 @@ export const WoowaAtelier: Project = {
   body: (
     <>
       <Section top>
-        TBU
+        CLAYDesign 개발
+        <Paragraph>
+          <Sentence value="말로 설명하면 우아한공방으로 화면을 그려 주는 사내 생성형 UI 빌더" />
+          <Sentence>
+            <ExternalLink
+              href="https://deliveryhero.jobs/blog/how-we-actually-design-with-ai-at-baemin-building-claydesign-an-in-house-generative-ui-builder/"
+              label="How We Actually Design with AI at Baemin: Building CLAYDesign, an In-House Generative UI Builder"
+            />
+          </Sentence>
+          <Sentence>
+            <ExternalLink
+              href="https://fig-events.figma.com/developer-field-guide-customer-spotlight-kr/"
+              label="[Figma 웨비나] 우아한형제들, AI 시대에 디자인과 개발을 잇다"
+            />
+          </Sentence>
+          <Sentence>
+            <ExternalLink
+              href="https://youtu.be/zvykyAKQ1hg?si=WkDt5YXV0F-ay8hF&t=51"
+              label="[Figma 웨비나 맛보기] 배민은 AI 시대에 Figma를 이렇게 씁니다"
+            />
+          </Sentence>
+        </Paragraph>
+      </Section>
+      <Section>
+        디자인시스템 관련 글과 발표
         <Paragraph>
           <Sentence>
             <ExternalLink
