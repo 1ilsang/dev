@@ -19,6 +19,12 @@ describe('QuoteCard Component', () => {
       expect(container.querySelector('p')).not.toBeInTheDocument();
     });
 
+    it('should use smaller spacing when compact', () => {
+      const { container } = render(<QuoteCard compact>본문</QuoteCard>);
+      expect(container.firstChild).toHaveClass('my-5', 'pl-12');
+      expect(container.firstChild).not.toHaveClass('my-8', 'pt-12');
+    });
+
     it('should merge className', () => {
       const { container } = render(
         <QuoteCard className="mt-4">본문</QuoteCard>,
