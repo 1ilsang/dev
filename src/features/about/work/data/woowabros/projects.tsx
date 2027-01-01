@@ -89,42 +89,55 @@ export const WoowaAtelier: Project = {
   body: (
     <>
       <Section top>
-        CLAYDesign 개발
+        CLAYDesign 리딩
         <Paragraph>
-          <Sentence value="말로 설명하면 우아한공방으로 화면을 그려 주는 사내 생성형 UI 빌더" />
+          <Sentence value="프롬프트를 통해 배민 화면을 그리는 사내 생성형 UI 빌더" />
+          <Sentence value="파트 리더로서 주도적으로 프로덕트 개발 및 리딩" />
           <Sentence>
             <ExternalLink
               href="https://deliveryhero.jobs/blog/how-we-actually-design-with-ai-at-baemin-building-claydesign-an-in-house-generative-ui-builder/"
-              label="How We Actually Design with AI at Baemin: Building CLAYDesign, an In-House Generative UI Builder"
+              label="[Delivery Hero] How We Actually Design with AI at Baemin"
             />
           </Sentence>
-          <Sentence>
-            <ExternalLink
-              href="https://fig-events.figma.com/developer-field-guide-customer-spotlight-kr/"
-              label="[Figma 웨비나] 우아한형제들, AI 시대에 디자인과 개발을 잇다"
-            />
+          <Sentence value="Figma Webinar에서 배민의 디자인 프로세스와 AI 도구 활용 방법을 공유">
+            <Paragraph>
+              <Sentence>
+                <ExternalLink
+                  href="https://fig-events.figma.com/developer-field-guide-customer-spotlight-kr/"
+                  label="[Figma Webinar] 우아한형제들, AI 시대에 디자인과 개발을 잇다"
+                />
+              </Sentence>
+              <Sentence>
+                <ExternalLink
+                  href="https://youtu.be/zvykyAKQ1hg?si=WkDt5YXV0F-ay8hF&t=51"
+                  label="[Figma Webinar] 배민은 AI 시대에 Figma를 이렇게 씁니다"
+                />
+              </Sentence>
+            </Paragraph>
           </Sentence>
+        </Paragraph>
+      </Section>
+      <Section>
+        우아한공방 MCP 개발
+        <Paragraph>
+          <Sentence value="문서, 스토리북, 피그마에 흩어진 디자인시스템 정보를 AI 에이전트가 찾아 쓸 수 있도록 통합" />
+          <Sentence value="피그마 가이드 링크를 전달하면 우아한공방 컴포넌트와 패턴이 반영된 코드 제안" />
           <Sentence>
             <ExternalLink
-              href="https://youtu.be/zvykyAKQ1hg?si=WkDt5YXV0F-ay8hF&t=51"
-              label="[Figma 웨비나 맛보기] 배민은 AI 시대에 Figma를 이렇게 씁니다"
+              href="https://youtu.be/HTHcsVgI_CM?si=drfYedknEa0XdUCV&t=871"
+              label="[우아콘 2025] 당연해진 디자인시스템, 그다음 이야기: AST와 MCP로 여는 미래"
             />
           </Sentence>
         </Paragraph>
       </Section>
       <Section>
-        디자인시스템 관련 글과 발표
+        컴포넌트 스타일 우선순위 문제 해결
         <Paragraph>
+          <Sentence value="import 순서에 따라 컴포넌트 스타일이 깨지던 원인을 Vite 번들링 과정에서 파악" />
           <Sentence>
             <ExternalLink
               href="https://techblog.woowahan.com/23866"
               label="Vite에서 CSS 우선순위를 지키는 법: 우아한공방의 문제 해결기"
-            />
-          </Sentence>
-          <Sentence>
-            <ExternalLink
-              href="https://youtu.be/HTHcsVgI_CM?si=drfYedknEa0XdUCV&t=871"
-              label="당연해진 디자인시스템, 그다음 이야기: AST와 MCP로 여는 미래"
             />
           </Sentence>
         </Paragraph>

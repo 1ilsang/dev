@@ -78,7 +78,7 @@ export const UVP: Project = {
           <Sentence value="TSDoc 및 Storybook 적용">
             <Paragraph>
               <Sentence value="IDE 단계에서부터 데모 페이지까지 고려한 문서 작성" />
-              <Sentence value="관련 발표:&nbsp;">
+              <Sentence>
                 <ExternalLink
                   href="https://engineering.linecorp.com/ko/blog/ui-component-library-for-developers-with-typescript-storybook"
                   label="개발자를 위한 친절한 UI 컴포넌트 라이브러리 만들기"
@@ -94,7 +94,7 @@ export const UVP: Project = {
           <Sentence value="Yarn monorepo, Turborepo 적용">
             <Paragraph>
               <Sentence value="플러그인 개발이 용이하도록 Repository 전체 아키텍처 변경" />
-              <Sentence value="관련 내용:&nbsp;">
+              <Sentence>
                 <ExternalLink
                   href="https://engineering.linecorp.com/ko/blog/monorepo-with-turborepo"
                   label="Turborepo로 모노레포 개발 경험 향상하기"
