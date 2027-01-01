@@ -10,8 +10,9 @@ type QuoteCardProps = {
 };
 
 /**
- * 누군가의 말이나 예전에 쓴 글을 그대로 옮길 때 쓰는 카드.
- * 짧은 참조는 마크다운 인용(>)을 쓴다.
+ * 누군가 한 말이나 예전에 쓴 글(메모, 회고 등)을 원문 그대로 옮길 때 쓰는 카드.
+ * 한두 줄이면 compact를 쓴다. 문서 참조는 마크다운 인용(>), 참고와 주의는 Callout을 쓴다.
+ * 자세한 기준은 .agents/skills/create-post/SKILL.md에 있다.
  */
 export const QuoteCard = ({
   children,
