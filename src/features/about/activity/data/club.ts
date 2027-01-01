@@ -33,8 +33,8 @@ export const club: Activity[] = [
     endDate: 1683730800000,
   },
   {
-    name: 'Geultto 5th',
-    url: 'https://geultto.github.io/docs/intro',
+    name: '글또 5기',
+    url: 'https://geultto.github.io/',
     startDate: 1604156400000,
   },
 ].map((activity) => ({ ...activity, type: ActivityType.club }));
