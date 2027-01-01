@@ -99,7 +99,7 @@ export const WoowaAtelier: Project = {
           </Sentence>
           <Sentence>
             <ExternalLink
-              href="https://2025.woowacon.com/sessions?sessionId=819"
+              href="https://youtu.be/HTHcsVgI_CM?si=drfYedknEa0XdUCV&t=871"
               label="당연해진 디자인시스템, 그다음 이야기: AST와 MCP로 여는 미래"
             />
           </Sentence>
